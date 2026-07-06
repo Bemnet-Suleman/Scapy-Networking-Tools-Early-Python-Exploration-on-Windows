@@ -1,0 +1,13 @@
+[project]
+name = "ne-scripts"
+version = "0.1.0"
+description = "Educational network and password utilities for authorized security testing."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["scapy"]
+
+[project.urls]
+"Repository" = "https://github.com/yourname/ne-scripts"
+
+[project.scripts]
+ne-scripts = "main:main"
